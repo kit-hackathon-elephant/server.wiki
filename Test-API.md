@@ -34,6 +34,10 @@
 ## /tests/post
 + POST request only
 
+### sample post data
+```
+{"id":"test","body":"test"}
+```
 ### success
 ```
 {
