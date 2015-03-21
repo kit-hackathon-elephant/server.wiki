@@ -1,6 +1,6 @@
 # Location API
 
-## /locations/recode/
+## /locations/recode/**UUID**
 + POST request only
 
 ### POST sample
