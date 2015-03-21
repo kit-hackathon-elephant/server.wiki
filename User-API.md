@@ -1,6 +1,6 @@
 # User API
 
-## /user/signup
+## /users/signup
 
 ### success
 ```
