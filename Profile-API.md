@@ -1,8 +1,49 @@
 # Profile API
 
 ## /profiles/register/**UUID**
++ GET POST Request approval
++ UUID require
 
-### success
+### post data sample
+```
+{
+  "type_id":"1",            // integer 
+  "nickname":"vvr2veqv",    // alphaNumeric
+  "sex_id": "1",            // integer
+  "birthday":"2015-03-20"   // date (format : Ymd or Y-m-d)
+}
+```
+
+### success (GET)
+```
+{
+  status: {
+    code: "200"
+    message: "Return sex_list and type_list"
+    condition: "OK"
+  }-
+  body: {
+    sex: {
+      1: "男性"
+      2: "女性"
+      3: "その他"
+    }-
+    type: {
+      1: "シティーサイクル"
+      2: "通学自転車"
+      3: "電動自転車"
+      4: "折りたたみ自転車"
+      5: "クロスバイク"
+      6: "ピストバイク"
+      7: "ロードバイク"
+      8: "マウンテンバイク"
+      9: "BMX"
+    }-
+  }-
+}
+```
+
+### success (POST)
 ```
 {
   status: {
