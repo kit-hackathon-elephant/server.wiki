@@ -13,6 +13,10 @@
   "birthday":"2015-03-20"   // date (format : Ymd or Y-m-d)
 }
 ```
+copy ↓
+```
+{"type_id":"1","nickname":"vvr2veqv","sex_id": "1","birthday":"2015-03-20"}
+```
 
 ### success (GET)
 ```
